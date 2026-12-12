@@ -51,7 +51,7 @@ input[type="radio"] {
   margin-right: 4px;
 }
 
-button {
+form button[type="submit"] {
   width: 100%;
   padding: 12px;
   background-color: #2563eb;
@@ -62,13 +62,40 @@ button {
   cursor: pointer;
 }
 
-button:not(:disabled):hover {
+form button[type="submit"]:not(:disabled):hover {
   background-color: #1d4ed8;
 }
 
-button:disabled {
+form button[type="submit"]:disabled {
   background-color: #9ca3af;
   color: #ffffff;
   cursor: not-allowed;
   opacity: 1;
+}
+
+.Toastify__toast-container {
+  width: max-content;
+  max-width: calc(100vw - 32px);
+}
+
+.Toastify__toast {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.Toastify__toast-body {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.Toastify__close-button {
+  width: auto;
+  flex: 0 0 auto;
+  margin-left: 12px;
+  padding: 0;
+  background: transparent;
+  border: 0;
 }
