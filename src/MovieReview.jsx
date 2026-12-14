@@ -24,7 +24,7 @@ function MovieReview(){
         }
         setSending(true);
         let data = {"name":name, "rating":rating, "reveiw":review}
-        emailjs.send("service_v80zoqj","template_9w841ac",data,"dcmwS7vukCHJFHuDM")
+        emailjs.send("EMAILJS_SERVICE_KEY","EMAILJS_TEMPLATE_KEY",data,"EMAILJS_KEY")
         .then(res=>{
             toast.success("Email sent");
             setSending(false);
